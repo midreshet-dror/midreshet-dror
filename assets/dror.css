@@ -96,7 +96,10 @@ body .shadow-sm { box-shadow: 0 10px 30px -24px rgba(47, 53, 55, .28); }
 }
 @media (min-width: 768px) { .dr-header__bar { padding: 10px 48px; } }
 .dr-brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; }
-.dr-brand img { width: 52px; height: 52px; object-fit: contain; }
+.dr-brand img { width: 52px; height: 52px; object-fit: contain; transition: rotate .35s ease; }
+/* Hovering the header logo tilts it a little to the left */
+.dr-brand:hover img, .dr-brand:focus-visible img { rotate: -8deg; }
+@media (prefers-reduced-motion: reduce) { .dr-brand img { transition: none; } }
 .dr-brand span { font-family: var(--head); font-size: 1.5rem; font-weight: 400; letter-spacing: .01em; color: var(--sage-deep); }
 
 .dr-nav { display: none; align-items: center; gap: 4px; }
