@@ -341,6 +341,17 @@ main select, main textarea {
 }
 main input:focus, main select:focus, main textarea:focus { background-color: #fff; border-color: var(--sage); --tw-ring-color: rgba(74, 122, 96, .35); }
 
+/* "Collaborate with us on seminars" box on the home page: white to very light sage */
+.dr-collab-box { background: linear-gradient(175deg, #fff 0%, #fff 40%, #F5F9F6 70%, #E8F1EA 100%); }
+
+/* Contact form box on the home page: soft sage gradient with a light sky tint in the top-right corner, white fields */
+.dr-contact-box {
+  background:
+    radial-gradient(ellipse 65% 50% at 100% 0%, rgba(207, 228, 236, .95) 0%, rgba(207, 228, 236, 0) 72%),
+    linear-gradient(170deg, #F8FBF9 0%, #E5EFE8 55%, var(--sage-wash) 100%);
+}
+.dr-contact-box input:not([type="hidden"]), .dr-contact-box textarea, .dr-contact-box select { background-color: #fff; border-color: #C9DACD; }
+
 /* ---------- Footer ---------- */
 .dr-footer {
   margin-top: 64px;
