@@ -230,6 +230,7 @@ body .shadow-sm { box-shadow: 0 10px 30px -24px rgba(47, 53, 55, .28); }
   line-height: 1.14;
   color: #fff;
 }
+.dr-hero__source { font-family: var(--sans); font-size: .95rem; white-space: nowrap; opacity: .9; }
 .dr-hero__lead { margin: 0 0 32px; max-width: 34em; font-size: 1.2rem; line-height: 1.75; color: var(--ink-soft); }
 .dr-hero__quote { margin: 0 0 32px; font-family: var(--serif); font-size: 1.45rem; line-height: 1.6; color: var(--sage-deep); }
 .dr-hero__actions { display: flex; flex-wrap: wrap; gap: 12px; }
